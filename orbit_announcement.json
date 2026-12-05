@@ -1,17 +1,18 @@
 {
-  "id": "orbitboard-v2-1-7-winter-update-broadcast",
+  "id": "orbitboard-v2-1-8-winter-update-broadcast",
   "title": "Orbit Board Winter Update is Here! ❄️",
   "date": "December 2026",
-  "badge": "WINTER UPDATE 1 · v2.1.7",
-  "summary": "Orbit Board v2.1.7 (Winter Update 1) is out now with Liquid Glass & Snowdrift Polar themes, Local Backup & Restore, Quick Edit tools, Bengali UI, GIFs, and Landscape fixes.",
+  "badge": "WINTER UPDATE 1 · v2.1.8",
+  "summary": "Orbit Board Winter Update 1 (v2.1.8) is out now with Liquid Glass & Snowdrift Polar themes, full-surface photo wallpaper adjustment, Local Backup & Restore, Quick Edit tools, Bengali UI, GIFs, and Landscape fixes.",
   "highlights": [
     "New Liquid Glass optical refraction & Snowdrift Polar winter themes",
+    "Seamless edge-to-edge photo wallpaper adjustment across full keyboard",
     "Local Backup & Restore for themes, settings & shortcuts",
     "Quick Edit toolbar tools, Emoji styles & GIF tab",
     "Cutout-aware full-width Landscape keyboard & stability fixes"
   ],
-  "actionLabel": "Download v2.1.7 APK",
-  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.7/Orbit-Board-v2.1.7-arm64-stable-release.apk",
+  "actionLabel": "Download v2.1.8 APK",
+  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-arm64-stable-release.apk",
   "secondaryActionLabel": "Later",
   "minVersionCode": 1,
   "maxVersionCode": 2147483647,
