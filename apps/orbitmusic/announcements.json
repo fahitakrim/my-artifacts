@@ -1,20 +1,20 @@
 {
-  "id": "orbitwall-release-announcement",
-  "title": "ORBITWALL IS HERE",
-  "date": "October 2026",
-  "badge": "NEW APP",
-  "summary": "Orbitwall is now available! A minimal 4K wallpaper app crafted with Nothing OS lock screen aesthetics.",
+  "id": "orbitboard-v2-1-7-winter-update-music-broadcast",
+  "title": "Orbit Board Winter Update is Here! ❄️",
+  "date": "December 2026",
+  "badge": "WINTER UPDATE 1 · v2.1.7",
+  "summary": "Orbit Board Winter Update 1 (v2.1.7) has officially arrived! Experience true optical Liquid Glass & Snowdrift Polar themes, Local Backup & Restore, Quick Edit tools, Bengali UI, GIFs, and full-width Landscape fixes.",
   "highlights": [
-    "Handcrafted 4K & AMOLED wallpapers",
-    "Nothing OS lock screen clock styles",
-    "Ultra-lightweight footprint (~2.8 MB)"
+    "New Liquid Glass optical refraction & Snowdrift Polar winter themes",
+    "Local Backup & Restore for custom themes, shortcuts & settings",
+    "Quick Edit actions (Copy All, Cut All, Cycle Case, Resize) & GIF picker",
+    "Full Bengali (বাংলা) app interface & cutout-aware Landscape layout"
   ],
-  "actionLabel": "Get Orbitwall",
-  "actionUrl": "https://github.com/fahitakrim/my-artifacts",
-  "secondaryActionLabel": "Dismiss",
+  "actionLabel": "Get Orbit Board v2.1.7",
+  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.7",
+  "secondaryActionLabel": "Later",
   "minVersionCode": 1,
   "maxVersionCode": 2147483647,
-  "isCritical": false,
-  "autoShow": false,
-  "mode": "manual"
+  "isCritical": true,
+  "autoShow": true
 }

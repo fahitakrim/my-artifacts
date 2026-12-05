@@ -1,6 +1,13 @@
 {
   "announcements": [
     {
+      "id": "orbitboard-v2-1-7-winter-update",
+      "title": "Orbit Board Winter Update is Here! (v2.1.7)",
+      "badge": "WINTER UPDATE 1",
+      "date": "December 2026",
+      "description": "Orbit Board v2.1.7 (Winter Update 1) has arrived with Liquid Glass & Snowdrift Polar themes, Backup & Restore, Quick Edit actions, Bengali UI, GIFs, and Landscape fixes."
+    },
+    {
       "id": "orbitwall-v1-launch",
       "title": "Orbitwall v1.0 Released",
       "badge": "OFFICIAL LAUNCH",

@@ -1,22 +1,20 @@
 {
-  "id": "orbitboard-v2-0-0-major-release",
-  "title": "ORBIT BOARD v2.0.0 RELEASE",
-  "date": "November 2026",
-  "badge": "NEW RELEASE",
-  "summary": "Orbit Board v2.0.0 brings a redesigned 5-tab Customization Studio with live preview, the new Monored theme, dynamic arrow-pinned menu, Latin swipe typing, and richer Bengali typing.",
+  "id": "orbitboard-v2-1-7-winter-update-broadcast",
+  "title": "Orbit Board Winter Update is Here! ❄️",
+  "date": "December 2026",
+  "badge": "WINTER UPDATE 1 · v2.1.7",
+  "summary": "Orbit Board v2.1.7 (Winter Update 1) is out now with Liquid Glass & Snowdrift Polar themes, Local Backup & Restore, Quick Edit tools, Bengali UI, GIFs, and Landscape fixes.",
   "highlights": [
-    "🔴 New App Icon & Monored Theme",
-    "🎨 5-Tab Studio: Live Preview, Monet (You), Hex Keypad, Wallpapers & Glass/Float",
-    "🧭 Dynamic Action Bar: Auto-hides while typing, returns on Enter/Full Stop + 4 pinned tools",
-    "⌨️ Latin Swipe Typing, Smarter Glide Delete & Text Shortcuts",
-    "🇧🇩 Avro/Bornokromik Upgrades, Atma Font, Kaomoji & Custom Sound Packs",
-    "📋 Gboard-style Clipboard batch Edit Mode & Search comma fix"
+    "New Liquid Glass optical refraction & Snowdrift Polar winter themes",
+    "Local Backup & Restore for themes, settings & shortcuts",
+    "Quick Edit toolbar tools, Emoji styles & GIF tab",
+    "Cutout-aware full-width Landscape keyboard & stability fixes"
   ],
-  "actionLabel": "Download v2.0.0 Update (APK)",
-  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.0.0/Orbit-Board-v2.0.0-arm64-stable-release.apk",
+  "actionLabel": "Download v2.1.7 APK",
+  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.7/Orbit-Board-v2.1.7-arm64-stable-release.apk",
   "secondaryActionLabel": "Later",
   "minVersionCode": 1,
-  "maxVersionCode": 19999,
+  "maxVersionCode": 2147483647,
   "isCritical": true,
   "autoShow": true
 }
