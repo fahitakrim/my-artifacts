@@ -1,18 +1,17 @@
 {
-  "id": "orbitboard-v2-1-8-winter-update-music-broadcast",
-  "title": "Orbit Board Winter Update is Here! ❄️",
+  "id": "orbitboard-v2-2-0-update-music-broadcast",
+  "title": "Orbit Board v2.2.0 is Out! ⌨️",
   "date": "December 2026",
-  "badge": "WINTER UPDATE 1 · v2.1.8",
-  "summary": "Orbit Board Winter Update 1 (v2.1.8) has officially arrived! Experience true optical Liquid Glass & Snowdrift Polar themes, seamless edge-to-edge custom photo wallpaper adjustment, Local Backup & Restore, Quick Edit tools, Bengali UI, GIFs, and Landscape fixes.",
+  "badge": "UPDATE · v2.2.0",
+  "summary": "Orbit Board v2.2.0 is available with bottom-left minimize fix, improved Clipboard Manager & Quick-Clip, compact Landscape & Number Pad fixes, Emoji Size selector, and smoother Snowdrift Polar rendering.",
   "highlights": [
-    "New Liquid Glass optical refraction & Snowdrift Polar winter themes",
-    "Seamless full-surface photo wallpaper across Action Bar, keys & nav bar",
-    "Local Backup & Restore for custom themes, shortcuts & settings",
-    "Quick Edit actions (Copy All, Cut All, Cycle Case, Resize) & GIF picker",
-    "Full Bengali (বাংলা) app interface & cutout-aware Landscape layout"
+    "Fixed bottom-left minimize button not dismissing the keyboard",
+    "Improved Clipboard Manager with Quick-Clip, stable ordering & Recent/Pin toggle",
+    "Fixed Landscape height and Number Pad / spacebar label overflow",
+    "Added Emoji Size selector and Snowdrift Polar performance improvements"
   ],
-  "actionLabel": "Get Orbit Board v2.1.8",
-  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8",
+  "actionLabel": "Get Orbit Board v2.2.0",
+  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0",
   "secondaryActionLabel": "Later",
   "minVersionCode": 1,
   "maxVersionCode": 2147483647,

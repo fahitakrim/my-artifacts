@@ -14,7 +14,7 @@
   Welcome to the official distribution hub for the <b>Orbit Ecosystem</b>. Handcrafted Android applications engineered with a distinctive <b>Nothing OS & Bauhaus aesthetic</b>, uncompromising privacy, and fluid performance by <b><a href="https://x.com/TakrimFahim">Fahim Takrim</a></b>.
 </p>
 
-### 📲 [Browse All Releases](https://github.com/fahitakrim/my-artifacts/releases) · [Orbit Music APK (v3.6.3)](https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk) · [Orbit Music Extended APK (v1.0.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk) · [Orbit Board APK (v2.1.8)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-arm64-stable-release.apk) · [Orbitwall APK (v1.1.5)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk)
+### 📲 [Browse All Releases](https://github.com/fahitakrim/my-artifacts/releases) · [Orbit Music APK (v3.6.3)](https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk) · [Orbit Music Extended APK (v1.0.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk) · [Orbit Board APK (v2.2.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk) · [Orbitwall APK (v1.1.5)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk)
 
 </div>
 
@@ -26,7 +26,7 @@
 | :--- | :--- | :---: | :---: | :---: |
 | 🎵 **Orbit Music** | Minimalist Offline Music Player | `v3.6.3` Stable | [⬇️ Download APK (12.2 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk) | [v3.6.3 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/v3.6.3) |
 | 🎧 **Orbit Music Extended** | Online + Offline Streaming & Hi-Res Player | `v1.0.0` Extended | [⬇️ Download APK (13.7 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk) | [v1.0.0 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.0.0) |
-| ⌨️ **Orbit Board** | Nothing OS Keyboard & Bengali Layouts | `v2.1.8` Winter Update 1 | [⬇️ Download APK (13.9 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-arm64-stable-release.apk) | [v2.1.8 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8) |
+| ⌨️ **Orbit Board** | Nothing OS Keyboard & Bengali Layouts | `v2.2.0` Latest | [⬇️ Download APK (13.9 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk) | [v2.2.0 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0) |
 | 🪐 **Orbitwall** | 4K Wallpaper & Lockscreen Clocks | `v1.1.5` Latest | [⬇️ Download APK (2.8 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk) | [v1.1.5 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/v1.1.5) |
 
 ---
@@ -115,22 +115,21 @@
 
 > *A private, minimal Android keyboard crafted specifically with a Nothing OS aesthetic and complete Bengali layout support (Avro, Jatiyo, Probhat, Bangla).*
 
-[![Version](https://img.shields.io/badge/Version-v2.1.8%20Winter%20Update%201-E51C23?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8)
-[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device-blue?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8)
-[![Theme](https://img.shields.io/badge/Theme-Liquid%20Glass%20%26%20Snowdrift%20Polar-black?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8)
+[![Version](https://img.shields.io/badge/Version-v2.2.0%20Latest-E51C23?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0)
+[![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=flat-square&logo=android)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device-blue?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0)
+[![Theme](https://img.shields.io/badge/Theme-Liquid%20Glass%20%26%20Snowdrift%20Polar-black?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0)
 
-### ✨ Key Features (Orbit Board v2.1.8 — Winter Update 1)
-* ❄️ **Liquid Glass & Snowdrift Polar Themes:** Optical refraction & chromatic dispersion shaders paired with a dreamy pastel sky/clouds/stars default backdrop, full-surface edge-to-edge custom photo wallpaper adjustment across Action Bar, keys & navigation bar, plus the frosty arctic **Snowdrift Polar** theme.
-* 💾 **Local Backup & Restore:** Back up and restore custom themes, keyboard settings, preferences, and shortcuts locally anytime.
-* 🛠️ **Quick Edit Toolbar, GIF Tab & Emoji Styles:** Added **Copy All**, **Cut All**, **Cycle Case**, and direct **Resize** toolbar actions, built-in **GIF** browsing, and customizable emoji rendering styles.
-* 🇧🇩 **Bengali App UI & Expressive Settings:** Switch Orbit Board's interface between English and বাংলা with refreshed **Material 3 Expressive** settings & appearance controls.
-* 📱 **Landscape, Accuracy & Stability Upgrades:** Full-width cutout-aware Landscape layout, scaled vertical touch hitboxes, synced Resize sliders, live `C/X/V` toggle, inline Translate search, and Clipboard auto-delete **Off** by default.
+### ✨ Key Features (Orbit Board v2.2.0)
+* ❄️ **Liquid Glass & Snowdrift Polar Themes:** Optical refraction shaders with dreamy sky backdrop, full-surface custom photo wallpaper adjustment, and hardware-cached **Snowdrift Polar** rendering.
+* 📋 **Clipboard Manager & Quick-Clip:** Action Bar Quick-Clip pill (with OTP detection), instant text & image/screenshot capture, stable paste/pin ordering, Recent-first layout & `📌` order toggle.
+* ⌨️ **Navigation, Landscape & Number Pad Fixes:** Reliable bottom-left `⌄` keyboard minimize button, compact Landscape height clamping, and crisp Number Pad & narrow spacebar labels.
+* 😀 **Emoji Size, Quick Edit, GIFs & Backup:** Adjustable **Emoji Size** presets (`Compact` to `Extra Large`), **Copy/Cut All**, **Cycle Case**, **Resize**, built-in **GIF** picker, local Backup & Restore, and full English/বাংলা UI.
 
 ### 📥 Download Orbit Board APK
-* **ARM64-v8a Direct APK:** [Orbit-Board-v2.1.8-arm64-stable-release.apk](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-arm64-stable-release.apk) *(13.9 MB, Recommended)*
-* **Universal Direct APK:** [Orbit-Board-v2.1.8-universal-stable-release.apk](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-universal-stable-release.apk) *(16.9 MB)*
-* **GitHub Release Page:** [Orbit Board v2.1.8 — Winter Update 1](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.1.8)
+* **ARM64-v8a Direct APK:** [Orbit-Board-v2.2.0-arm64-stable-release.apk](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk) *(13.9 MB, Recommended)*
+* **Universal Direct APK:** [Orbit-Board-v2.2.0-universal-stable-release.apk](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-universal-stable-release.apk) *(16.9 MB)*
+* **GitHub Release Page:** [Orbit Board v2.2.0](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0)
 
 ---
 

@@ -1,18 +1,17 @@
 {
-  "id": "orbitboard-v2-1-8-winter-update-broadcast",
-  "title": "Orbit Board Winter Update is Here! ❄️",
+  "id": "orbitboard-v2-2-0-broadcast",
+  "title": "Orbit Board v2.2.0 is Out! ⌨️",
   "date": "December 2026",
-  "badge": "WINTER UPDATE 1 · v2.1.8",
-  "summary": "Orbit Board Winter Update 1 (v2.1.8) is out now with Liquid Glass & Snowdrift Polar themes, full-surface photo wallpaper adjustment, Local Backup & Restore, Quick Edit tools, Bengali UI, GIFs, and Landscape fixes.",
+  "badge": "UPDATE · v2.2.0",
+  "summary": "Orbit Board v2.2.0 is available with bottom-left minimize button fix, improved Clipboard Manager & Quick-Clip, compact Landscape & Number Pad fixes, Emoji Size selector, and Snowdrift Polar optimizations.",
   "highlights": [
-    "New Liquid Glass optical refraction & Snowdrift Polar winter themes",
-    "Seamless edge-to-edge photo wallpaper adjustment across full keyboard",
-    "Local Backup & Restore for themes, settings & shortcuts",
-    "Quick Edit toolbar tools, Emoji styles & GIF tab",
-    "Cutout-aware full-width Landscape keyboard & stability fixes"
+    "Fixed bottom-left minimize button not dismissing the keyboard",
+    "Improved Clipboard Manager with Quick-Clip, stable ordering & Recent/Pin toggle",
+    "Fixed Landscape height and Number Pad / spacebar label overflow",
+    "Added Emoji Size selector and Snowdrift Polar performance improvements"
   ],
-  "actionLabel": "Download v2.1.8 APK",
-  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.1.8/Orbit-Board-v2.1.8-arm64-stable-release.apk",
+  "actionLabel": "Download v2.2.0 APK",
+  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk",
   "secondaryActionLabel": "Later",
   "minVersionCode": 1,
   "maxVersionCode": 2147483647,
