@@ -1,0 +1,17 @@
+{
+  "latestVersion": "1.0",
+  "versionCode": 1,
+  "releaseDate": "December 2026",
+  "title": "Orbit Dial v1.0",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0",
+  "changelog": [
+    "Initial public release of Orbit Dial (Boldism x Material 3 Expressive phone dialer)",
+    "Bento Favorites & Recents grids, Speed Dial, T9 search, and Customization Studio",
+    "Native Telecom InCallService, Call Screening / Spam blocker, and Call Recording",
+    "Modern tactile dialpad sound engine and Orbit haptics",
+    "Built-in Orbit Ecosystem Update Scanner and Announcements"
+  ],
+  "isCritical": false,
+  "autoShow": true
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "orbitdial-v1-0-launch",
+    "title": "ORBIT DIAL v1.0 IS LIVE!",
+    "date": "December 2026",
+    "badge": "INITIAL RELEASE · v1.0",
+    "summary": "Welcome to Orbit Dial v1.0! Designed with Boldism x Material 3 Expressive aesthetics, Bento Favorites & Recents, native Telecom InCall UI, Call Screening, and built-in Orbit Ecosystem updates.",
+    "highlights": [
+      "Bento Favorites & Recents grids with quick T9 dialpad search",
+      "Native Telecom InCallService, lockscreen-ready call UI, and Call Recording",
+      "Built-in Call Screening spam/wildcard blocker & Speed Dial",
+      "Customization Studio with Boldism themes, fonts, dialpad tones & Orbit haptics",
+      "In-app Update Scanner connected to Orbit Apps Hub"
+    ],
+    "actionLabel": "View Release Notes",
+    "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0",
+    "secondaryActionLabel": "Got It",
+    "minVersionCode": 1,
+    "maxVersionCode": 2147483647,
+    "isCritical": false,
+    "autoShow": false
+  }
+]

@@ -14,7 +14,7 @@
   Welcome to the official distribution hub for the <b>Orbit Ecosystem</b>. Handcrafted Android applications engineered with a distinctive <b>Nothing OS & Bauhaus aesthetic</b>, uncompromising privacy, and fluid performance by <b><a href="https://x.com/TakrimFahim">Fahim Takrim</a></b>.
 </p>
 
-### 📲 [Browse All Releases](https://github.com/fahitakrim/my-artifacts/releases) · [Orbit Music APK (v3.6.3)](https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk) · [Orbit Music Extended APK (v1.0.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk) · [Orbit Board APK (v2.2.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk) · [Orbitwall APK (v1.1.5)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk)
+### 📲 [Browse All Releases](https://github.com/fahitakrim/my-artifacts/releases) · [Orbit Music APK (v3.6.3)](https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk) · [Orbit Music Extended APK (v1.0.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk) · [Orbit Board APK (v2.2.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk) · [Orbitwall APK (v1.1.5)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk) · [Orbit Dial APK (v1.0)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk)
 
 </div>
 
@@ -28,6 +28,7 @@
 | 🎧 **Orbit Music Extended** | Online + Offline Streaming & Hi-Res Player | `v1.0.0` Extended | [⬇️ Download APK (13.7 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk) | [v1.0.0 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.0.0) |
 | ⌨️ **Orbit Board** | Nothing OS Keyboard & Bengali Layouts | `v2.2.0` Latest | [⬇️ Download APK (13.9 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk) | [v2.2.0 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0) |
 | 🪐 **Orbitwall** | 4K Wallpaper & Lockscreen Clocks | `v1.1.5` Latest | [⬇️ Download APK (2.8 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk) | [v1.1.5 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/v1.1.5) |
+| 📞 **Orbit Dial** | Boldism & M3 Expressive Phone Dialer | `v1.0` Release | [⬇️ Download APK (3.1 MB)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk) | [v1.0 Notes](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0) |
 
 ---
 
@@ -42,6 +43,7 @@
   - [✨ Key Features](#-key-features-orbit-board-v139)
   - [📥 Download Orbit Board APK](#-download-orbit-board-apk)
 - [3. Orbitwall — 4K Nothing OS Wallpaper App](#3-orbitwall--4k-nothing-os-wallpaper-app)
+- [4. Orbit Dial — Boldism & M3 Expressive Phone Dialer](#4-orbit-dial--boldism--m3-expressive-phone-dialer)
 - [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - [Developer & Contact](#-developer--contact)
 
@@ -153,6 +155,27 @@
 
 ---
 
+## 4. Orbit Dial — Boldism & M3 Expressive Phone Dialer
+
+> *A fast, expressive Material 3 & Boldism phone dialer, contacts manager, speed dial, call screener, and call recorder crafted for the Orbit Ecosystem.*
+
+[![Version](https://img.shields.io/badge/Version-v1.0%20Release-E5252A?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0)
+[![Android](https://img.shields.io/badge/Android-7.0%2B%20(API%2024--36)-3DDC84?style=flat-square&logo=android)](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0)
+[![Size](https://img.shields.io/badge/Size-3.1%20MB-purple?style=flat-square)](https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk)
+
+### ✨ Key Features (Orbit Dial v1.0)
+* 📞 **Native Telecom In-Call Experience:** Full-screen, lockscreen-ready `InCallService` UI with quick answer/decline actions, conference call support, and call recording.
+* 🧩 **Bento Favorites & Recents:** Expressive Bento grid layouts for Favorites and Call History, Speed Dial slots, and fast T9 dialpad search.
+* 🛡️ **Built-In Call Screening:** Block spam, unknown, hidden, or wildcard numbers directly via Android `CallScreeningService`.
+* 🎨 **Customization Studio & Tactile Dialpad:** Boldism & Glyph themes, custom fonts (`Ndot`, `JetBrains Mono`, `Plus Jakarta Sans`), modern dialpad sound engine, and Orbit haptics.
+* 🔄 **Orbit Ecosystem Updater:** Non-intrusive in-app update scanner & announcement sheets connected to `my-artifacts`.
+
+### 📥 Download Orbit Dial APK
+* **ARM64-v8a Direct APK:** [Orbit-Dial-v1.0-arm64-release.apk](https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk) *(3.1 MB)*
+* **Release Notes:** [Orbit Dial v1.0 Release](https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0)
+
+---
+
 ## ❓ Frequently Asked Questions (FAQ)
 
 <details>
@@ -172,7 +195,7 @@ Yes. Orbit Music natively decodes lossless audio up to 24-bit/192kHz (FLAC, WAV,
 
 <details>
 <summary><b>4. How do Orbit apps update?</b></summary>
-Orbit Music and Orbit Board come with built-in non-intrusive update checkers that notify you whenever a new release is published right here on GitHub.
+Orbit Music, Orbit Board, and Orbit Dial come with built-in non-intrusive update checkers that notify you whenever a new release is published right here on GitHub.
 </details>
 
 ---
