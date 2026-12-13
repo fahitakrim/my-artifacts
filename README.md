@@ -48,10 +48,10 @@
         <b><a href="#1-orbit-dial">Orbit Dial</a></b> &nbsp;<code>NEW</code><br/>
         <sub>Fahim Takrim · Communication · Boldism &amp; M3 Expressive Dialer</sub>
       </td>
-      <td align="center"><code>v1.0</code></td>
+      <td align="center"><code>v1.0.1</code></td>
       <td align="center">3.1 MB</td>
-      <td align="center"><b>48+</b></td>
-      <td align="center"><a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk"><img src="https://img.shields.io/badge/Install-APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Dial" /></a></td>
+      <td align="center"><b>50+</b></td>
+      <td align="center"><a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.1/Orbit-Dial-v1.0.1-arm64-release.apk"><img src="https://img.shields.io/badge/Install-APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Dial" /></a></td>
     </tr>
     <tr>
       <td align="center"><a href="#2-orbit-board"><img src="art/icons/orbit_board.png" width="56" height="56" alt="Orbit Board Logo" /></a></td>
@@ -113,16 +113,16 @@
     <td valign="middle">
       <h3 style="margin:0;">1. Orbit Dial</h3>
       <sub><b>Fahim Takrim</b> · Communication · Contains no ads · Android 7.0+ (API 24–36)</sub><br/><br/>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0/Orbit-Dial-v1.0-arm64-release.apk"><img src="https://img.shields.io/badge/Install_APK-3.1_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Dial APK" /></a>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0"><img src="https://img.shields.io/badge/Version-v1.0-181A22?style=for-the-badge" alt="Orbit Dial v1.0" /></a>
-      <img src="https://img.shields.io/github/downloads/fahitakrim/my-artifacts/orbitdial-v1.0/total?style=for-the-badge&color=1A73E8&label=Total%20Downloads" alt="Orbit Dial Total Downloads" />
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.1/Orbit-Dial-v1.0.1-arm64-release.apk"><img src="https://img.shields.io/badge/Install_APK-3.1_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Dial APK" /></a>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.1"><img src="https://img.shields.io/badge/Version-v1.0.1-181A22?style=for-the-badge" alt="Orbit Dial v1.0.1" /></a>
+      <img src="https://img.shields.io/badge/Total_Downloads-50%2B-1A73E8?style=for-the-badge" alt="Orbit Dial Total Downloads" />
     </td>
   </tr>
 </table>
 
 > A fast, tactile Material 3 & Boldism phone dialer, contacts manager, speed dial, call screener, and call recorder built for everyday speed.
 
-- **What's New (`v1.0`):** Initial public release featuring Bento Favorites & Recents grids, native Telecom `InCallService` + lockscreen call UI, `CallScreeningService` spam/wildcard blocker, tactile dialpad sound engine, Customization Studio, and built-in Orbit Ecosystem OTA updater.
+- **What's New (`v1.0.1`):** Fixed system keyboard popping up on dialpad number box, added **Ndot** font support across dialpad & in-call DTMF keypad, polished 120Hz animations & directional transitions, fixed T9 Call button action, prevented duplicate Dialpad back-stack entries, and hardened Call Screening contact matching.
 - **Data Safety:** On-device contacts & call logs · Zero ads · No third-party analytics.
 
 ---
