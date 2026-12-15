@@ -1,17 +1,17 @@
 {
-  "latestVersion": "1.0.1",
-  "versionCode": 2,
+  "latestVersion": "1.0.2",
+  "versionCode": 3,
   "releaseDate": "December 2026",
-  "title": "Orbit Dial v1.0.1",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.1/Orbit-Dial-v1.0.1-arm64-release.apk",
-  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.1",
+  "title": "Orbit Dial v1.0.2",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-arm64-release.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitdial-v1.0.2",
   "changelog": [
-    "Prevented system soft keyboard from popping up on the dialpad number box while keeping cursor, tap-to-seek, and copy/paste intact",
-    "Applied Ndot font across dialpad digits, number readout, and in-call DTMF keypad when Ndot style is active",
-    "120Hz animation & transition polish: GPU-only dialpad key press scaling, smoother springs, directional screen transitions, and smooth sheet blur dismissal",
-    "Fixed T9 suggestion Call icon to place calls directly and row tap to open contact details",
-    "Prevented duplicate Dialpad entries in back-stack on tel: and Add Call intents",
-    "Fixed Call Screening unknown-caller contact matching so '*' codes like *86 never act as wildcards"
+    "New Mono Red OLED default theme plus 5 Minimal OLED & Phone Material You wallpaper-adaptive color combinations",
+    "4 selectable Incoming Call Answer styles: Neon Lottie pill (default), Theme Expand, Center Bi-Slider, and Orbit Rotary Arc",
+    "Optional Eyes-Only caller expressions (Cartoon & Minimal Visor packs in Settings -> Calls & Dialpad -> Caller eyes, OFF by default)",
+    "120Hz Material 3 Emphasized transitions, swipe-down dialpad dismissal, and smoother In-Call & Call-Ended animations",
+    "Graceful USSD/MMI code handling (*123#, *#06#) with floating status pill instead of fake InCall screen",
+    "Fixed CONNECTED flash pill hiding the live call duration timer, and removed call recording for lean 3.1 MB footprint"
   ],
   "isCritical": false,
   "autoShow": true
