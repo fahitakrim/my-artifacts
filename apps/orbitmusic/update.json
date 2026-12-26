@@ -1,16 +1,17 @@
 {
-  "latestVersion": "3.6.3",
-  "versionCode": 16,
-  "releaseDate": "November 2026",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk",
-  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.6.3",
+  "latestVersion": "3.8.8",
+  "versionCode": 26,
+  "releaseDate": "December 2026",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-arm64-v8a-release.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8",
   "changelog": [
-    "Pixel-style dynamic widgets: Classic card, 2x2 quadrant, and 4x1 bar",
-    "Material You dynamic theming and Glance support for home screen widgets",
-    "Ultra-responsive Now Playing swipe gestures with fluid drag sensitivity",
-    "Eliminated swipe stutter, freezing, and race conditions during mini player expansion",
-    "Refreshed Bauhaus & Nothing OS launcher icons and typography",
-    "General stability enhancements and performance optimizations"
+    "Multiple launcher app icons with live visual previews",
+    "15+ multi-color accent themes & dynamic Material You support",
+    "Completely redesigned minimal Library with asymmetric Local Music bento grid",
+    "4 Now Playing screens (Circle, Boxy, Cassette Tape, Rotating Ring) with mini previews",
+    "10-band equalizer support inside the floating Equalizer sheet",
+    "Liquid Glass UI polish, pure black OLED Cassette mode & smoother progress bar animations",
+    "Persistent custom cover photos, Years dropdown filter, and improved back navigation"
   ],
   "isCritical": false
 }

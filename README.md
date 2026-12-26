@@ -67,13 +67,13 @@
     <tr>
       <td align="center"><a href="#3-orbit-music"><img src="art/icons/orbit_music.png" width="56" height="56" alt="Orbit Music Logo" /></a></td>
       <td>
-        <b><a href="#3-orbit-music">Orbit Music</a></b><br/>
-        <sub>Fahim Takrim · Music &amp; Audio · Offline Hi-Res FLAC Player &amp; Synced Lyrics</sub>
+        <b><a href="#3-orbit-music">Orbit Music</a></b> &nbsp;<code>UPDATED</code><br/>
+        <sub>Fahim Takrim · Music &amp; Audio · Offline Hi-Res Player, 10-Band EQ &amp; Liquid Glass</sub>
       </td>
-      <td align="center"><code>v3.6.3</code></td>
-      <td align="center">12.2 MB</td>
+      <td align="center"><code>v3.8.8</code></td>
+      <td align="center">12.8 MB</td>
       <td align="center"><b>6.8K+</b></td>
-      <td align="center"><a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk"><img src="https://img.shields.io/badge/Install-APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music" /></a></td>
+      <td align="center"><a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8"><img src="https://img.shields.io/badge/Install-APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music" /></a></td>
     </tr>
     <tr>
       <td align="center"><a href="#4-orbit-music-extended"><img src="art/icons/orbit_music_ext.png" width="56" height="56" alt="Orbit Music Extended Logo" /></a></td>
@@ -160,17 +160,18 @@
     </td>
     <td valign="middle">
       <h3 style="margin:0;">3. Orbit Music</h3>
-      <sub><b>Fahim Takrim</b> · Music &amp; Audio · Contains no ads · 100% Offline · Android 8.0+</sub><br/><br/>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.6.3/Orbit-Music-v3.6.3.apk"><img src="https://img.shields.io/badge/Install_APK-12.2_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music APK" /></a>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.6.3"><img src="https://img.shields.io/badge/Version-v3.6.3-181A22?style=for-the-badge" alt="Orbit Music v3.6.3" /></a>
+      <sub><b>Fahim Takrim</b> · Music &amp; Audio · Contains no ads · 100% Offline · Android 9.0+</sub><br/><br/>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-arm64-v8a-release.apk"><img src="https://img.shields.io/badge/Install_ARM64-APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music ARM64 APK" /></a>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-universal-release.apk"><img src="https://img.shields.io/badge/Universal-12.8_MB-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music Universal APK" /></a>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8"><img src="https://img.shields.io/badge/Version-v3.8.8-E5252A?style=for-the-badge" alt="Orbit Music v3.8.8" /></a>
       <img src="https://img.shields.io/badge/Total_Downloads-6.8K%2B-1A73E8?style=for-the-badge" alt="Orbit Music Total Downloads" />
     </td>
   </tr>
 </table>
 
-> Minimalist offline Android audio player engineered with a tactile turntable SeekDial, curved **ArcTimeline**, **LRCLIB synced lyrics**, and **24-bit/192kHz Hi-Res** playback (`FLAC`, `WAV`, `ALAC`, `MP3`, `AAC`, `Opus`).
+> Minimalist offline Android audio player engineered with a tactile turntable SeekDial, curved **ArcTimeline**, **LRCLIB synced lyrics**, **Liquid Glass UI**, and **24-bit/192kHz Hi-Res** playback (`FLAC`, `WAV`, `ALAC`, `MP3`, `AAC`, `Opus`).
 
-- **What's New (`v3.6.3`):** Pixel-style dynamic home screen widgets (`Classic`, `2x2 Quadrant`, `4x1 Bar`) with Material You Glance support, ultra-responsive Now Playing swipe gestures, and refreshed Bauhaus iconography.
+- **What's New (`v3.8.8`):** Multiple launcher app icons with live previews, 15+ multi-color accent themes, redesigned minimal Library with customizable Local Music bento grid, 4 Now Playing screens (*Circle, Boxy, Cassette, Ring*), 10-band equalizer in the floating EQ sheet, and smoother progress bar animations.
 
 <details>
 <summary><b>📸 View Orbit Music Screenshots (8)</b></summary>

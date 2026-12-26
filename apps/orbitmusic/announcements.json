@@ -1,20 +1,20 @@
 {
-  "id": "orbitboard-v2-2-0-update-music-broadcast",
-  "title": "Orbit Board v2.2.0 is Out! ⌨️",
+  "id": "orbitmusic-v3-8-8-release",
+  "title": "Orbit Music v3.8.8 is Out! 🎧",
   "date": "December 2026",
-  "badge": "UPDATE · v2.2.0",
-  "summary": "Orbit Board v2.2.0 is available with bottom-left minimize fix, improved Clipboard Manager & Quick-Clip, compact Landscape & Number Pad fixes, Emoji Size selector, and smoother Snowdrift Polar rendering.",
+  "badge": "UPDATE · v3.8.8",
+  "summary": "Orbit Music (Offline) v3.8.8 brings multiple app icons, 15+ color accent themes, a redesigned minimal Library, 4 Now Playing screens, a 10-band equalizer, and Liquid Glass UI.",
   "highlights": [
-    "Fixed bottom-left minimize button not dismissing the keyboard",
-    "Improved Clipboard Manager with Quick-Clip, stable ordering & Recent/Pin toggle",
-    "Fixed Landscape height and Number Pad / spacebar label overflow",
-    "Added Emoji Size selector and Snowdrift Polar performance improvements"
+    "Multiple app icons with live visual previews",
+    "15+ multi-color accent themes & Liquid Glass UI",
+    "Redesigned minimal Library with customizable Local Music bento grid",
+    "4 Now Playing screens (Circle, Boxy, Cassette, Ring) & 10-band equalizer"
   ],
-  "actionLabel": "Get Orbit Board v2.2.0",
-  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0",
+  "actionLabel": "Update to v3.8.8",
+  "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8",
   "secondaryActionLabel": "Later",
   "minVersionCode": 1,
-  "maxVersionCode": 2147483647,
-  "isCritical": true,
+  "maxVersionCode": 25,
+  "isCritical": false,
   "autoShow": true
 }
