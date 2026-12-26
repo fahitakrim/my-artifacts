@@ -16,8 +16,8 @@
     "secondaryActionLabel": "Later",
     "minVersionCode": 1,
     "maxVersionCode": 20199,
-    "isCritical": true,
-    "autoShow": true
+    "isCritical": false,
+    "autoShow": false
   },
   {
     "id": "orbitboard-v2-2-0-welcome",
@@ -37,7 +37,7 @@
     "minVersionCode": 20200,
     "maxVersionCode": 2147483647,
     "isCritical": false,
-    "autoShow": true
+    "autoShow": false
   },
   {
     "id": "orbitboard-v123-mic-permission-notice-v1",
