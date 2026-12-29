@@ -1,17 +1,16 @@
 {
-  "latestVersion": "3.8.8",
-  "versionCode": 26,
+  "latestVersion": "3.9.1",
+  "versionCode": 29,
+  "title": "Orbit Music v3.9.1",
   "releaseDate": "December 2026",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-arm64-v8a-release.apk",
-  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.8.8",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-arm64.apk",
+  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-universal.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.9.1",
   "changelog": [
-    "Multiple launcher app icons with live visual previews",
-    "15+ multi-color accent themes & dynamic Material You support",
-    "Completely redesigned minimal Library with asymmetric Local Music bento grid",
-    "4 Now Playing screens (Circle, Boxy, Cassette Tape, Rotating Ring) with mini previews",
-    "10-band equalizer support inside the floating Equalizer sheet",
-    "Liquid Glass UI polish, pure black OLED Cassette mode & smoother progress bar animations",
-    "Persistent custom cover photos, Years dropdown filter, and improved back navigation"
-  ],
-  "isCritical": false
+    "New full-bleed Turntable Now Playing theme with 3D brushed-aluminum tonearm, groove-tracking micro-vibration, outward pause swing, and Speed / EQ / Queue dock",
+    "Consolidated Home, Favorites, and Library headers with Settings pinned on the right",
+    "Added Settings switches to show or hide Featured Music and Listening Stats on Home",
+    "Removed duplicate Bookmark and Lyrics icons from Cassette and Ring player bottom bars",
+    "Full-library shuffle, persistent sort/repeat/loop settings, and improved local tag editing"
+  ]
 }

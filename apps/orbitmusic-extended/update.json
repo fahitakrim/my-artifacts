@@ -1,12 +1,17 @@
 {
-  "latestVersion": "1.0.0",
-  "versionCode": 1,
-  "title": "Orbit Music Extended v1.0.0",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk",
+  "latestVersion": "1.4.6",
+  "versionCode": 29,
+  "title": "Orbit Music Extended v1.4.6",
+  "releaseDate": "December 2026",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-arm64.apk",
+  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-universal.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.4.6",
   "changelog": [
-    "Online music streaming with infinite radio autoplay and smart recommendations",
-    "Hybrid playlists & favorites supporting both online tracks and local music",
-    "Streaming quality settings, smart caching, and 1:1 Boxy progress scrubber",
-    "Liquid Glass optics and Nothing OS / Bauhaus Glyph design"
+    "New full-bleed Turntable Now Playing theme with 3D brushed-aluminum tonearm, groove-tracking micro-vibration, outward pause swing, and Orbit sliders & icons",
+    "Fixed blank Explore screen when set as default startup destination",
+    "Redesigned Explore with compact search, removed mood shortcuts row, and easier YouTube & local playlists access",
+    "Consolidated Home, Favorites, and Library headers with Settings pinned on the right",
+    "Added Settings switches to show or hide Featured Music and Listening Stats on Home (included in backups)",
+    "Fixed online queue add/play next, search ranking, download status actions, and full-app wiring checks"
   ]
 }
