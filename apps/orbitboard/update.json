@@ -1,17 +1,18 @@
 {
-  "latestVersion": "2.2.0",
-  "versionCode": 20200,
-  "releaseDate": "December 2026",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk",
-  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-universal-stable-release.apk",
-  "mirrorDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0",
-  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0",
-  "title": "Orbit Board v2.2.0",
+  "latestVersion": "2.6.9",
+  "versionCode": 20249,
+  "releaseDate": "January 2027",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-arm64-stable-release.apk",
+  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-universal-stable-release.apk",
+  "mirrorDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9",
+  "title": "Orbit Board v2.6.9 — Winter Update 2",
   "changelog": [
-    "Fixed bottom-left minimize button not dismissing the keyboard",
-    "Improved Clipboard Manager with Quick-Clip, stable ordering & Recent/Pin toggle",
-    "Fixed Landscape height and Number Pad / spacebar label overflow",
-    "Added Emoji Size selector and Snowdrift Polar performance improvements"
+    "Built-in Offline Voice Engine (Bangla & English packs, China-ROM ready)",
+    "Orbit Store with 16 new free downloadable Special theme packs",
+    "New bn.en (Banglish) layout & Smart Engine 3.2 offline AI",
+    "New themes: Analog Synth, Typewriter, T.E.R.M.I.N.A.L., Chaos 2, Orbit 2 & E-Ink Drafting",
+    "New default app logo (Classic switcher), Kalam font, Translate voice bar & 60fps polish"
   ],
   "isCritical": true,
   "autoShow": true

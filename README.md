@@ -15,9 +15,9 @@
 <p>
   <sub>
     <b>Categories:</b>
-    <a href="#1-orbit-music">Music &amp; Audio</a> &nbsp;·&nbsp;
-    <a href="#2-orbit-dial">Communication</a> &nbsp;·&nbsp;
-    <a href="#3-orbit-board">Productivity &amp; Input</a> &nbsp;·&nbsp;
+    <a href="#1-orbit-board">Productivity &amp; Input</a> &nbsp;·&nbsp;
+    <a href="#2-orbit-music">Music &amp; Audio</a> &nbsp;·&nbsp;
+    <a href="#3-orbit-dial">Communication</a> &nbsp;·&nbsp;
     <a href="#4-orbit-music-extended">Streaming</a> &nbsp;·&nbsp;
     <a href="#5-orbitwall">Personalization</a> &nbsp;·&nbsp;
     <a href="#-ota-manifest-directory">OTA Hub</a>
@@ -43,9 +43,23 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="#1-orbit-music"><img src="art/icons/orbit_music.png" width="56" height="56" alt="Orbit Music Logo" /></a></td>
+      <td align="center"><a href="#1-orbit-board"><img src="art/icons/orbit_board.png" width="56" height="56" alt="Orbit Board Logo" /></a></td>
       <td>
-        <b><a href="#1-orbit-music">Orbit Music</a></b> &nbsp;<code>NEW · v3.8.8</code><br/>
+        <b><a href="#1-orbit-board">Orbit Board</a></b> &nbsp;<code>NEW · v2.6.9</code><br/>
+        <sub>Fahim Takrim · Productivity · Offline Voice, Orbit Store, bn.en AI &amp; Dynamic Themes</sub>
+      </td>
+      <td align="center"><code>v2.6.9</code></td>
+      <td align="center">24.1 MB</td>
+      <td align="center"><b>63.1K+</b></td>
+      <td align="center">
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-arm64-stable-release.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Board ARM64" /></a><br/>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-universal-stable-release.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Board Universal" /></a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><a href="#2-orbit-music"><img src="art/icons/orbit_music.png" width="56" height="56" alt="Orbit Music Logo" /></a></td>
+      <td>
+        <b><a href="#2-orbit-music">Orbit Music</a></b><br/>
         <sub>Fahim Takrim · Music &amp; Audio · Offline Hi-Res Player, 10-Band EQ &amp; Liquid Glass</sub>
       </td>
       <td align="center"><code>v3.8.8</code></td>
@@ -57,9 +71,9 @@
       </td>
     </tr>
     <tr>
-      <td align="center"><a href="#2-orbit-dial"><img src="art/icons/orbit_dial.png" width="56" height="56" alt="Orbit Dial Logo" /></a></td>
+      <td align="center"><a href="#3-orbit-dial"><img src="art/icons/orbit_dial.png" width="56" height="56" alt="Orbit Dial Logo" /></a></td>
       <td>
-        <b><a href="#2-orbit-dial">Orbit Dial</a></b><br/>
+        <b><a href="#3-orbit-dial">Orbit Dial</a></b><br/>
         <sub>Fahim Takrim · Communication · Boldism &amp; M3 Expressive Dialer</sub>
       </td>
       <td align="center"><code>v1.0.2</code></td>
@@ -68,20 +82,6 @@
       <td align="center">
         <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-arm64-release.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Dial ARM64" /></a><br/>
         <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitdial-v1.0.2/Orbit-Dial-v1.0.2-universal-release.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Dial Universal" /></a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><a href="#3-orbit-board"><img src="art/icons/orbit_board.png" width="56" height="56" alt="Orbit Board Logo" /></a></td>
-      <td>
-        <b><a href="#3-orbit-board">Orbit Board</a></b><br/>
-        <sub>Fahim Takrim · Productivity · Bengali (Avro/Jatiyo) &amp; Liquid Glass Keyboard</sub>
-      </td>
-      <td align="center"><code>v2.2.0</code></td>
-      <td align="center">13.9 MB</td>
-      <td align="center"><b>63.1K+</b></td>
-      <td align="center">
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Board ARM64" /></a><br/>
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-universal-stable-release.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Board Universal" /></a>
       </td>
     </tr>
     <tr>
@@ -191,9 +191,9 @@
     <td valign="middle">
       <h3 style="margin:0;">3. Orbit Board</h3>
       <sub><b>Fahim Takrim</b> · Productivity &amp; Input · Contains no ads · Android 7.0+</sub><br/><br/>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk"><img src="https://img.shields.io/badge/Install_ARM64-13.9_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Board ARM64" /></a>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-universal-stable-release.apk"><img src="https://img.shields.io/badge/Universal-16.9_MB-181A22?style=for-the-badge" alt="Orbit Board Universal" /></a>
-      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0"><img src="https://img.shields.io/badge/Version-v2.2.0-E5252A?style=for-the-badge" alt="Orbit Board v2.2.0" /></a>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-arm64-stable-release.apk"><img src="https://img.shields.io/badge/Install_ARM64-13.9_MB-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Board ARM64" /></a>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-universal-stable-release.apk"><img src="https://img.shields.io/badge/Universal-16.9_MB-181A22?style=for-the-badge" alt="Orbit Board Universal" /></a>
+      <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9"><img src="https://img.shields.io/badge/Version-v2.6.9-E5252A?style=for-the-badge" alt="Orbit Board v2.6.9" /></a>
       <img src="https://img.shields.io/badge/Total_Downloads-63.1K%2B-1A73E8?style=for-the-badge" alt="Orbit Board Total Downloads" />
     </td>
   </tr>
@@ -201,7 +201,7 @@
 
 > A private, Nothing OS-inspired Android keyboard with complete Bengali typing (Avro, Jatiyo, Probhat, Bornokromik), AGSL Liquid Glass themes, and smart clipboard tools.
 
-- **What's New (`v2.2.0`):** Reliable bottom-left minimize navigation, Action Bar Quick-Clip pill with OTP detection and stable pin ordering, compact Landscape height clamping, **Emoji Size** presets (`Compact` to `Extra Large`), GPU-cached **Snowdrift Polar** theme, and full English / বাংলা settings UI.
+- **What's New (`v2.6.9`):** Reliable bottom-left minimize navigation, Action Bar Quick-Clip pill with OTP detection and stable pin ordering, compact Landscape height clamping, **Emoji Size** presets (`Compact` to `Extra Large`), GPU-cached **Snowdrift Polar** theme, and full English / বাংলা settings UI.
 - **About this app:** Optical **Liquid Glass** shader keys, full-surface custom photo wallpaper, local `.orbitbackup` Backup & Restore, GIF picker, Quick Edit actions, and 100% on-device privacy.
 
 ---

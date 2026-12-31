@@ -1,40 +1,40 @@
 [
   {
-    "id": "orbitboard-v2-2-0-update",
-    "title": "ORBIT BOARD v2.2.0 IS HERE!",
-    "date": "December 2026",
-    "badge": "UPDATE · v2.2.0",
-    "summary": "Orbit Board v2.2.0 is out with bottom-left minimize arrow fix, improved Clipboard Manager & Quick-Clip, Landscape and Number Pad refinements, Studio Emoji Size control, and faster Snowdrift Polar rendering.",
+    "id": "orbitboard-v2-6-9-update",
+    "title": "ORBIT BOARD v2.6.9 — WINTER UPDATE 2!",
+    "date": "January 2027",
+    "badge": "UPDATE · v2.6.9",
+    "summary": "Orbit Board v2.6.9 (Winter Update 2) is out with Built-in Offline Voice Engine, Orbit Store (16 new free Special themes), bn.en Smart Engine 3.2, Analog Synth, Typewriter, T.E.R.M.I.N.A.L., Chaos 2, new default logo, and Kalam font.",
     "highlights": [
-      "Fixed bottom-left minimize button not dismissing the keyboard",
-      "Improved Clipboard Manager with Quick-Clip, stable ordering & Recent/Pin toggle",
-      "Fixed Landscape height and Number Pad / spacebar label overflow",
-      "Added Emoji Size selector and Snowdrift Polar performance improvements"
+      "Built-in Offline Voice Engine (Bangla & English packs, China-ROM ready)",
+      "Orbit Store with 16 new free downloadable Special theme packs",
+      "New bn.en (Banglish) layout & Smart Engine 3.2 offline AI",
+      "New themes: Analog Synth, Typewriter, T.E.R.M.I.N.A.L., Chaos 2, Orbit 2 & E-Ink Drafting"
     ],
-    "actionLabel": "Download v2.2.0",
-    "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.2.0/Orbit-Board-v2.2.0-arm64-stable-release.apk",
+    "actionLabel": "Download v2.6.9",
+    "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitboard-v2.6.9/Orbit-Board-v2.6.9-arm64-stable-release.apk",
     "secondaryActionLabel": "Later",
     "minVersionCode": 1,
-    "maxVersionCode": 20199,
+    "maxVersionCode": 20248,
     "isCritical": false,
     "autoShow": false
   },
   {
-    "id": "orbitboard-v2-2-0-welcome",
-    "title": "WELCOME TO ORBIT BOARD v2.2.0!",
-    "date": "December 2026",
-    "badge": "LATEST · v2.2.0",
-    "summary": "You are running Orbit Board v2.2.0! Enjoy reliable bottom-bar keyboard dismissal, improved Clipboard Manager with Quick-Clip & stable ordering, refined Landscape & Number Pad layouts, and Emoji Size control.",
+    "id": "orbitboard-v2-6-9-welcome",
+    "title": "WELCOME TO ORBIT BOARD v2.6.9!",
+    "date": "January 2027",
+    "badge": "LATEST · v2.6.9",
+    "summary": "You are running Orbit Board v2.6.9 (Winter Update 2)! Enjoy Offline Voice Typing, Orbit Store Special themes, bn.en Smart Engine 3.2, Analog Synth, Typewriter, T.E.R.M.I.N.A.L., Chaos 2, and Kalam font.",
     "highlights": [
-      "Bottom-left minimize arrow & edge-to-edge touch fix",
-      "Clipboard Quick-Clip, stable paste/pin order & Recent/Pin toggle",
-      "Compact Landscape height & crisp Number Pad / spacebar labels",
-      "Studio Emoji Size selector & Snowdrift Polar GPU caching"
+      "Built-in Offline Voice Engine & Translate voice Action Bar",
+      "Orbit Store: 16 free downloadable Special themes",
+      "New Analog Synth, Typewriter, T.E.R.M.I.N.A.L. & Chaos 2 themes",
+      "New default app logo (Classic switcher) & Kalam font"
     ],
     "actionLabel": "View Release Notes",
-    "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.2.0",
+    "actionUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitboard-v2.6.9",
     "secondaryActionLabel": "Got It",
-    "minVersionCode": 20200,
+    "minVersionCode": 20249,
     "maxVersionCode": 2147483647,
     "isCritical": false,
     "autoShow": false
