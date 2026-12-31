@@ -62,12 +62,12 @@
         <b><a href="#2-orbit-music">Orbit Music</a></b><br/>
         <sub>Fahim Takrim · Music &amp; Audio · Offline Hi-Res Player, 10-Band EQ &amp; Liquid Glass</sub>
       </td>
-      <td align="center"><code>v3.8.8</code></td>
-      <td align="center">12.8 MB</td>
+      <td align="center"><code>v3.9.1</code></td>
+      <td align="center">12.7 MB</td>
       <td align="center"><b>6.8K+</b></td>
       <td align="center">
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-arm64-v8a-release.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music ARM64" /></a><br/>
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.8.8/Orbit-Music-v3.8.8-universal-release.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music Universal" /></a>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-arm64.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music ARM64" /></a><br/>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-universal.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music Universal" /></a>
       </td>
     </tr>
     <tr>
@@ -90,12 +90,12 @@
         <b><a href="#4-orbit-music-extended">Orbit Music Extended</a></b><br/>
         <sub>Fahim Takrim · Music &amp; Streaming · Online Radio, Hybrid Playlists &amp; Liquid Glass</sub>
       </td>
-      <td align="center"><code>v1.0.0</code></td>
-      <td align="center">13.7 MB</td>
+      <td align="center"><code>v1.4.6</code></td>
+      <td align="center">13.9 MB</td>
       <td align="center"><b>1.3K+</b></td>
       <td align="center">
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.0.0/Orbit-Music-Extended-v1.0.0.apk"><img src="https://img.shields.io/badge/Install_APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music Extended" /></a><br/>
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.0.0"><img src="https://img.shields.io/badge/Release_Page-181A22?style=for-the-badge" alt="Orbit Music Extended Release Page" /></a>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-arm64.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music Extended ARM64" /></a><br/>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-universal.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbit Music Extended Universal" /></a>
       </td>
     </tr>
     <tr>
@@ -108,8 +108,8 @@
       <td align="center">2.8 MB</td>
       <td align="center"><b>50.9K+</b></td>
       <td align="center">
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-latest/Orbitwall.apk"><img src="https://img.shields.io/badge/Install_APK-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbitwall" /></a><br/>
-        <a href="https://github.com/fahitakrim/my-artifacts/releases/tag/orbitwall-v1.1.5"><img src="https://img.shields.io/badge/Release_Page-181A22?style=for-the-badge" alt="Orbitwall Release Page" /></a>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-v1.1.5/Orbitwall-v1.1.5.apk"><img src="https://img.shields.io/badge/ARM64-01875F?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbitwall ARM64" /></a><br/>
+        <a href="https://github.com/fahitakrim/my-artifacts/releases/download/orbitwall-v1.1.5/Orbitwall-v1.1.5.apk"><img src="https://img.shields.io/badge/Universal-181A22?style=for-the-badge&logo=android&logoColor=white" alt="Install Orbitwall Universal" /></a>
       </td>
     </tr>
   </tbody>
