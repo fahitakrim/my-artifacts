@@ -1,17 +1,16 @@
 {
-  "latestVersion": "1.4.6",
-  "versionCode": 29,
-  "title": "Orbit Music Extended v1.4.6",
-  "releaseDate": "December 2026",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-arm64.apk",
-  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.6/Orbit-Music-Extended-v1.4.6-universal.apk",
-  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.4.6",
+  "latestVersion": "1.4.8",
+  "versionCode": 31,
+  "title": "Orbit Music Extended v1.4.8",
+  "releaseDate": "January 2027",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.8/Orbit-Music-Extended-v1.4.8-arm64.apk",
+  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/orbitmusic-extended-v1.4.8/Orbit-Music-Extended-v1.4.8-universal.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/orbitmusic-extended-v1.4.8",
   "changelog": [
-    "New full-bleed Turntable Now Playing theme with 3D brushed-aluminum tonearm, groove-tracking micro-vibration, outward pause swing, and Orbit sliders & icons",
-    "Fixed blank Explore screen when set as default startup destination",
-    "Redesigned Explore with compact search, removed mood shortcuts row, and easier YouTube & local playlists access",
-    "Consolidated Home, Favorites, and Library headers with Settings pinned on the right",
-    "Added Settings switches to show or hide Featured Music and Listening Stats on Home (included in backups)",
-    "Fixed online queue add/play next, search ranking, download status actions, and full-app wiring checks"
+    "Playing from Search now builds an endless similar-song Radio queue instead of repeating the search list (filters duplicates and unwanted variants)",
+    "Upgraded to true equal-power overlapping Crossfade (1-12s slider, off by default)",
+    "Downloaded online songs now show in Favorites > Offline and play without internet from Favorites & Playlists",
+    "Fixed playback stopping after one song, Repeat mode ending early, and stuck notification / Close (X) button",
+    "Compact fused top-bar icons, bottom-sheet menus across 6 screens, playlist thumbnails, custom gallery + preset covers, and 00:00 duration auto-fix"
   ]
 }

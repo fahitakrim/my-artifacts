@@ -1,16 +1,16 @@
 {
-  "latestVersion": "3.9.1",
-  "versionCode": 29,
-  "title": "Orbit Music v3.9.1",
-  "releaseDate": "December 2026",
-  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-arm64.apk",
-  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.1/Orbit-Music-v3.9.1-universal.apk",
-  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.9.1",
+  "latestVersion": "3.9.2",
+  "versionCode": 30,
+  "title": "Orbit Music v3.9.2",
+  "releaseDate": "January 2027",
+  "downloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.2/Orbit-Music-v3.9.2-arm64.apk",
+  "universalDownloadUrl": "https://github.com/fahitakrim/my-artifacts/releases/download/v3.9.2/Orbit-Music-v3.9.2-universal.apk",
+  "releasePageUrl": "https://github.com/fahitakrim/my-artifacts/releases/tag/v3.9.2",
   "changelog": [
-    "New full-bleed Turntable Now Playing theme with 3D brushed-aluminum tonearm, groove-tracking micro-vibration, outward pause swing, and Speed / EQ / Queue dock",
-    "Consolidated Home, Favorites, and Library headers with Settings pinned on the right",
-    "Added Settings switches to show or hide Featured Music and Listening Stats on Home",
-    "Removed duplicate Bookmark and Lyrics icons from Cassette and Ring player bottom bars",
-    "Full-library shuffle, persistent sort/repeat/loop settings, and improved local tag editing"
+    "Added true equal-power Crossfade (1-12s slider, off by default, included in backups)",
+    "Fixed playback stopping after one song and Repeat mode turning off early",
+    "Fixed Close (X) button and notification staying stuck after closing from Recents",
+    "Fixed blank Library / Favorites screen when set as default startup destination",
+    "Compact fused top-bar icons, bottom-sheet menus across 6 screens, playlist thumbnails, and custom gallery + preset covers (including smart playlists)"
   ]
 }
